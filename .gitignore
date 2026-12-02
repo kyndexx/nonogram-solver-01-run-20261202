@@ -1,0 +1,7 @@
+.env
+.env.*
+*.pem
+credentials
+keypair.json
+makefun-keypair.json
+.makefun/
